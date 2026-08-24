@@ -29,3 +29,7 @@ fix some bugs in snippets
 ### 1.0.4
 
 fix some security patches in dependencies
+
+### 1.0.5
+
+fix some security patches in dependencies
